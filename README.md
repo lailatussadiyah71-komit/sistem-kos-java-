@@ -31,10 +31,10 @@ java SistemKos
 ## Screenshot
 
 ### Tampilan awal
-![Tampilan awal](screenshot/1-tampilan-awal.png)
+![Tampilan awal](screenshot/1.%20%20tampilan%20awal.png)
 
 ### Penghuni ditambahkan dan ditandai lunas
-![Data tersimpan](screenshot/2-tambah-dan-lunas.png)
+![Tambah dan lunas](screenshot/2.tampilan%20tambah%20dan%20lunas.png)
 
-### Peringatan kamar sudah terisi
-![Peringatan](screenshot/3-peringatan.png)
+### Peringatan jika belum memilih penghuni
+![Peringatan](screenshot/3.%20tampilan%20peringatan.png)
